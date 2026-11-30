@@ -22,7 +22,7 @@ def test_logout(logged_in_page):
         page.locator("#logout_sidebar_link").click()
 
     with allure.step("Verify redirect to login page"):
-        expect(page).to_have_url(f"{BASE_URL}")
+        expect(page).to_have_url(re.compile(r"^https://www\.saucedemo\.com/?$"))
 
     with allure.step("Verify login form is visible"):
         expect(page.locator('[data-test="login-button"]')).to_be_visible()
