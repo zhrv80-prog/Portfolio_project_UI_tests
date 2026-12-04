@@ -1,4 +1,7 @@
-## UI Test Automation Framework for https://www.saucedemo.com/
+## UI Test Automation Framework
+
+### https://www.saucedemo.com/.
+
 ### (IN PROGRESS)
 **English** | [Русский](./README.ru.md)
 
@@ -13,7 +16,19 @@
 ![PyCharm_icon.png](pictures/icons/PyCharm_icon.png)
 ![Jenkins_icon.png](pictures/icons/Jenkins_icon.png)
 ![img.png](pictures/icons/img.png)
+
+
+
+## ✅ Test Coverage
+
+- Login
+- Logout
+- Add item to the cart
+- Remove item from the cart
+- Inventory
+- 
 ![img.png](pictures/img.png)
+
 ## Allure
 ![img_1.png](pictures/img_1.png)
 ## Jenkins
